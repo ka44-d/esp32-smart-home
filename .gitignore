@@ -1,0 +1,28 @@
+# Build outputs and generated files
+**/build/
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+*.apk
+*.aab
+*.ipa
+
+# Local configuration and secrets
+.env
+.env.*
+*.keystore
+*.jks
+key.properties
+google-services.json
+GoogleService-Info.plist
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
